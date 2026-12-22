@@ -11,7 +11,7 @@ const app = express();
 
 // Middleware
 const allowedOrigins = (
-  process.env.FRONTEND_URLS || "http://localhost:3000"
+  process.env.FRONTEND_URLS || "http://localhost:3000,https://vercel.app"
 )
   .split(",")
   .map((url) => url.trim());
