@@ -1,4 +1,3 @@
-
 const express = require("express");
 const cors = require("cors");
 const dotenv = require("dotenv");
@@ -8,6 +7,9 @@ dotenv.config();
 const connectDB = require("./config/db");
 
 const app = express();
+
+// Connect to Database
+connectDB();
 
 // Middleware
 const allowedOrigins = (
@@ -51,20 +53,13 @@ app.use((err, req, res, next) => {
   });
 });
 
-// Start server after database connection
+// Start server locally & export for Vercel
 const PORT = process.env.PORT || 8000;
 
-const startServer = async () => {
-  try {
-    await connectDB();
+if (process.env.NODE_ENV !== "production") {
+  app.listen(PORT, () => {
+    console.log(`HiddenHorizon Server running on port ${PORT}`);
+  });
+}
 
-    app.listen(PORT, () => {
-      console.log(`HiddenHorizon Server running on port ${PORT}`);
-    });
-  } catch (error) {
-    console.error("Server startup failed:", error.message);
-    process.exit(1);
-  }
-};
-
-startServer();
+module.exports = app;
