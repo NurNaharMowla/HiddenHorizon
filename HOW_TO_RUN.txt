@@ -1,0 +1,6 @@
+1. Node.js (LTS) install koro: https://nodejs.org
+2. Zip extract kore HiddenHorizon folder-e terminal kholo
+3. npm run setup   (shudhu prothombar)
+4. npm run app
+Browser: http://localhost:3000   Bondho korte: Ctrl+C
+Prothombar internet lagbe, database download hobe.
