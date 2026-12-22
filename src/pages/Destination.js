@@ -97,7 +97,7 @@ function Destination({
             <h2>{selected.name}</h2>
             <p>📍 {selected.district}, Bangladesh</p>
             <p>⭐ Rating: {avg} / 5</p>
-            <p>🕒 Travel Time: {selected.time || selected.travelTime || selected.duration || "2-3 Days"}</p>
+            <p>🕒 Travel Time: {selected.time || selected.travelTime || selected.duration || "2-3 Hours"}</p>
             <p>💰 Budget: {selected.budget}</p>
 
             <p>
