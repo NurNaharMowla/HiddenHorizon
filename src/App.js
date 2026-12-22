@@ -11,7 +11,7 @@ import Destination from "./pages/Destination";
 import TravelPlanner from "./pages/Planner";
 import Login from "./pages/Login";
 import MapPage from "./pages/Map";
-import { Community, CommunityBanner } from "./pages/Community";
+import { Community } from "./pages/Community";
 
 function App() {
   const [page, setPage] = useState("Home");
