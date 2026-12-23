@@ -1,12 +1,15 @@
+
 const mongoose = require("mongoose");
 
 const connectDB = async () => {
   try {
-    const mongoURI = "mongodb+srv://admin:admin1234@nextgen.x186jdk.mongodb.net/hiddenhorizon?retryWrites=true&w=majority";
+    const mongoURI = process.env.MONGO_URI;
+
+    if (!mongoURI) {
+      throw new Error("MONGO_URI is missing in .env");
+    }
 
     await mongoose.connect(mongoURI, {
-      family: 4,
-      tlsAllowInvalidCertificates: true,
       serverSelectionTimeoutMS: 15000,
     });
 
