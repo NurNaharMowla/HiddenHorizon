@@ -11,22 +11,13 @@ const app = express();
 // Connect to Database
 connectDB();
 
-// Middleware
-const allowedOrigins = (
-  process.env.FRONTEND_URLS || "http://localhost:3000,https://vercel.app"
-)
-  .split(",")
-  .map((url) => url.trim());
-
+// Middleware (CORS Fixed for Railway & Localhost)
 app.use(
   cors({
-    origin: function (origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        return callback(null, true);
-      }
-
-      return callback(new Error("Not allowed by CORS"));
-    },
+    origin: true,
+    credentials: true,
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
 
