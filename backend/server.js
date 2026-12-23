@@ -53,13 +53,11 @@ app.use((err, req, res, next) => {
   });
 });
 
-// Start server locally & export for Vercel
+// Start server on Railway & locally
 const PORT = process.env.PORT || 8000;
 
-if (process.env.NODE_ENV !== "production") {
-  app.listen(PORT, () => {
-    console.log(`HiddenHorizon Server running on port ${PORT}`);
-  });
-}
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`HiddenHorizon Server running on port ${PORT}`);
+});
 
 module.exports = app;
