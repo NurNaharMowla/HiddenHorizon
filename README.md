@@ -4,7 +4,7 @@ HiddenHorizon is a full-stack web application for exploring tourist destinations
 
 ## Live Link
 - **Live Website:** https://zoological-flow-production-237dac9e.up.railway.app/
-
+- **GitHub Repository:** https://github.com/NurNaharMowla/HiddenHorizon
 ## Features
 - Browse tourist spots with images and details
 - User registration and login authentication
@@ -12,10 +12,19 @@ HiddenHorizon is a full-stack web application for exploring tourist destinations
 - Responsive design for desktop and mobile
 
 ## Tech Stack
-- **Frontend:** React.js, CSS
+- **Frontend:** React.js, CSS3
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB Atlas
+- **Deployment:** Railway
 
+## Project Structure
+```text
+HiddenHorizon/
+├── public/          # Static assets and destination images
+├── src/             # React frontend components, pages, and styles
+├── backend/         # Express server, API routes, and MongoDB models
+└── package.json     # Frontend dependencies and scripts
+```
 ## How to Run Locally
 
 1. **Clone the repository:**
