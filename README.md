@@ -25,8 +25,6 @@ HiddenHorizon/
 ├── backend/         # Express server, API routes, and MongoDB models
 └── package.json     # Frontend dependencies and scripts
 ```
-## How to Run Locally
-
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/NurNaharMowla/HiddenHorizon.git 
